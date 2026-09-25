@@ -1,33 +1,36 @@
 # Hi, I'm Kirsten 👋
 
-I'm an aspiring **Data Analyst / Business Intelligence Analyst** currently developing my skills in data analysis, visualization, and business insights.
+I'm a Business Intelligence Analyst with a Certificate of Completion in Business Intelligence Analytics from TripleTen.
 
-I enjoy turning raw data into clear, actionable insights that help organizations make better decisions.
+I enjoy turning raw data into clear, actionable insights that help organizations better understand their business and make data-informed decisions. I'm passionate about data visualization, analytics, and finding meaningful stories within data.
 
 ## 🚀 What I'm Currently Working On
-- Completing the **TripleTen Business Intelligence Analytics program**
-- Building **Tableau dashboards and analytics projects**
-- Strengthening my **SQL and data analysis skills**
-- Creating portfolio projects for **GitHub and Tableau Public**
+- Building Tableau and Power BI dashboards
+- Strengthening my SQL and data analysis skills
+- Expanding my portfolio with projects that demonstrate practical business insights
+- Continuing to develop my skills in data storytelling and visualization
 
 ## 🛠 Tools & Technologies
 - SQL
 - Tableau
+- Power BI
 - Excel
 - Google Sheets
 - Data Visualization
-- Data Analysis
+- Data Cleaning & Analysis
 
 ## 📊 Portfolio
 You can find my dashboards and projects here:
 - [Tableau Public](https://public.tableau.com/app/profile/kirsten.kline/vizzes)
 - [TripleTen Projects](https://github.com/Kirsklin/Data_projects_TripleTen)
 
-## 🌱 Currently Learning
+## 🌱 Currently Growing My Skills
 - Advanced SQL queries
 - Data storytelling
 - Dashboard design best practices
-- Business analytics techniques
+- Power BI & DAX
+- Business analytics
+- Data-driven decision making
 
 ## 📫 How to Reach Me
 - LinkedIn: www.linkedin.com/in/kirstenkline 
@@ -35,4 +38,4 @@ You can find my dashboards and projects here:
 
 ---
 
-⭐ I'm actively working toward becoming a **Data Analyst / Business Intelligence Analyst** and building projects that demonstrate real-world data skills.
+⭐ I'm building my career in Business Intelligence and Data Analytics and using hands-on projects to showcase how I turn data into meaningful business insights.
