@@ -1,18 +1,17 @@
 # Hi, I'm Kirsten 👋
 
-I'm a Business Intelligence Analyst with a Certificate of Completion in Business Intelligence Analytics from TripleTen.
+I'm a Business Intelligence Analyst with a TripleTen Certificate of Completion in Business Intelligence Analytics.
 
 I enjoy turning raw data into clear, actionable insights that help organizations better understand their business and make data-informed decisions. I'm passionate about data visualization, analytics, and finding meaningful stories within data.
 
 ## 🚀 What I'm Currently Working On
-- Building Tableau and Power BI dashboards
+- Building Power BI dashboards
 - Strengthening my SQL and data analysis skills
 - Expanding my portfolio with projects that demonstrate practical business insights
 - Continuing to develop my skills in data storytelling and visualization
 
 ## 🛠 Tools & Technologies
 - SQL
-- Tableau
 - Power BI
 - Excel
 - Google Sheets
@@ -30,7 +29,7 @@ You can find my dashboards and projects here:
 - Dashboard design best practices
 - Power BI & DAX
 - Business analytics
-- Data-driven decision making
+- Data-driven decision-making
 
 ## 📫 How to Reach Me
 - LinkedIn: www.linkedin.com/in/kirstenkline 
