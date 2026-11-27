@@ -2,7 +2,7 @@
 
 I'm a Business Intelligence Analyst with a TripleTen Certificate of Completion in Business Intelligence Analytics.
 
-I enjoy turning raw data into clear, actionable insights that help organizations better understand their business and make data-informed decisions. I'm passionate about data visualization, analytics, and finding meaningful stories within data.
+I enjoy turning raw data into clear, actionable insights that help organizations better understand their business and make data-informed decisions. I'm naturally curious and enjoy investigating problems, uncovering the root causes, and finding solutions that improve processes and drive better outcomes. I'm passionate about data analytics, visualization, and discovering the meaningful stories hidden within data.
 
 ## 🚀 What I'm Currently Working On
 - Building Power BI dashboards
@@ -37,4 +37,4 @@ You can find my dashboards and projects here:
 
 ---
 
-⭐ I'm building my career in Business Intelligence and Data Analytics and using hands-on projects to showcase how I turn data into meaningful business insights.
+⭐ I'm building my career in Business Intelligence and Data Analytics, and using hands-on projects to showcase how I turn data into meaningful business insights.
